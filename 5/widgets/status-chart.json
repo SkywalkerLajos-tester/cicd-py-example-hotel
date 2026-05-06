@@ -1,0 +1,1 @@
+[{"uid":"33df94eafa7b9cba","name":"test_hotel_list","time":{"start":1778083657927,"stop":1778083659030,"duration":1103},"status":"passed","severity":"normal"},{"uid":"a0f47c0cce97e656","name":"Hootel Login","time":{"start":1778083654289,"stop":1778083655264,"duration":975},"status":"passed","severity":"trivial"}]
